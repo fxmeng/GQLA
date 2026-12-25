@@ -15,7 +15,7 @@ Multi-head Latent Attention (MLA), the attention used in DeepSeek-V2/V3, jointly
 ## Repository layout
 
 ```
-GQLA_preprint/
+GQLA/
 ├── pyproject.toml             # package metadata + vLLM plugin entry point
 ├── README.md
 ├── src/                       # Python package (import src.X)
@@ -39,8 +39,8 @@ The package targets **GLM-4.7-Flash** (`glm4_moe_lite` family). Extension to Dee
 ## Install
 
 ```bash
-git clone https://github.com/MuLabPKU/TransArch
-cd TransArch/GQLA_preprint
+git clone https://github.com/fxmeng/GQLA
+cd GQLA
 pip install -e . --no-build-isolation
 ```
 
